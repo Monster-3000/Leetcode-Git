@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Monster-3000/Leetcode-Git/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/Monster-3000/Leetcode-Git/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Monster-3000/Leetcode-Git/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0707-design-linked-list](https://github.com/Monster-3000/Leetcode-Git/tree/master/0707-design-linked-list) |
 ## Queue
 |  |
 | ------- |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Monster-3000/Leetcode-Git/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Monster-3000/Leetcode-Git/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0445-add-two-numbers-ii](https://github.com/Monster-3000/Leetcode-Git/tree/master/0445-add-two-numbers-ii) |
+| [0707-design-linked-list](https://github.com/Monster-3000/Leetcode-Git/tree/master/0707-design-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/Monster-3000/Leetcode-Git/tree/master/1669-merge-in-between-linked-lists) |
 ## Recursion
 |  |
