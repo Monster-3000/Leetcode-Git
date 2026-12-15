@@ -10,7 +10,7 @@ public:
         int n = q.size();
         while(n>1){
             q.push(q.front());//if size greater than 1 then push the last element first into the queue
-            q.pop();//then remove the
+            q.pop();//then remove the duplicate
             n--;
         }
     }
@@ -22,7 +22,7 @@ public:
     }
     
     int top() {
-        return q.front();
+        return q.front();//first element to be removed which is at the end of the queue
     }
     
     bool empty() {
