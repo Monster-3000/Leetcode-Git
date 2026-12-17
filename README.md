@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Monster-3000/Leetcode-Git/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Monster-3000/Leetcode-Git/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Monster-3000/Leetcode-Git/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Monster-3000/Leetcode-Git/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Monster-3000/Leetcode-Git/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Monster-3000/Leetcode-Git/tree/master/3903-smallest-stable-index-i) |
 ## Backtracking
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Monster-3000/Leetcode-Git/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Monster-3000/Leetcode-Git/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Monster-3000/Leetcode-Git/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Monster-3000/Leetcode-Git/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
