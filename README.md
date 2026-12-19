@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Monster-3000/Leetcode-Git/tree/master/1046-last-stone-weight) |
 | [1254-number-of-closed-islands](https://github.com/Monster-3000/Leetcode-Git/tree/master/1254-number-of-closed-islands) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Monster-3000/Leetcode-Git/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Monster-3000/Leetcode-Git/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Monster-3000/Leetcode-Git/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/Monster-3000/Leetcode-Git/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Monster-3000/Leetcode-Git/tree/master/2256-minimum-average-difference) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Monster-3000/Leetcode-Git/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Monster-3000/Leetcode-Git/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Monster-3000/Leetcode-Git/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Monster-3000/Leetcode-Git/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Monster-3000/Leetcode-Git/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/Monster-3000/Leetcode-Git/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Monster-3000/Leetcode-Git/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/Monster-3000/Leetcode-Git/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/Monster-3000/Leetcode-Git/tree/master/0455-assign-cookies) |
 | [0922-sort-array-by-parity-ii](https://github.com/Monster-3000/Leetcode-Git/tree/master/0922-sort-array-by-parity-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Monster-3000/Leetcode-Git/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2540-minimum-common-value](https://github.com/Monster-3000/Leetcode-Git/tree/master/2540-minimum-common-value) |
 ## Dynamic Programming
 |  |
