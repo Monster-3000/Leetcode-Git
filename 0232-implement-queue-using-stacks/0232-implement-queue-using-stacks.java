@@ -7,20 +7,20 @@ class MyQueue {
     public void push(int x) {
         Stack<Integer> temp = new Stack<>();
         while(s.empty()==false){
-            temp.push(s.peek());
-            s.pop();
+            temp.push(s.pop());
+            
         }
+
         s.push(x);
+
         while(temp.empty()==false){
-            s.push(temp.peek());
-            temp.pop();
+            s.push(temp.pop());
+            
         }
     }
     
     public int pop() {
-        int k = s.peek();
-        s.pop();
-        return k;
+                return s.pop();
         
     }
     
